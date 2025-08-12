@@ -209,10 +209,10 @@ broke. It never did.
 [^9]: TextMate also has some support for this way of working, but it is
     conceived and accomplished a little differently.
 
-[^10]: See [Merlin Mann](http://inboxzero.com/), amongst others, for
+[^10]: See [Merlin Mann](https://web.archive.org/web/20140222083549/http://inboxzero.com/), amongst others, for
     more on this point.
 
 [^11]: Mike Hall's brilliant "[Org-Mode in your Pocket is a GNU-Shaped
-    Devil](http://mph.puddingbowl.org/2010/02/org-mode-in-your-pocket-is-a-gnu-shaped-devil/)"
+    Devil](https://mike.puddingtime.org/posts/2010-02-03-orgmode-in-your/)"
     makes this point very well.
 

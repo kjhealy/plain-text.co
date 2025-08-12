@@ -36,7 +36,7 @@ along with R, knitr, pandoc, and a
 [TeX distribution](https://tug.org/mactex/). Note that the default
 set-ups for `knitr` and `pandoc`---the two key pieces of the
 process---will do most of what we want with no further tweaking. What
-I will you here are just the relevant options to use and switches to
+I will show you here are just the relevant options to use and switches to
 set for these tools, together with some templates and document samples
 showing how nice-looking output can be produced in practice.
 
@@ -153,7 +153,7 @@ needed. It's a powerful tool. For a good basic introduction, take a
 look at Karl Broman's
 "[Minimal Make](http://kbroman.org/minimal_make/)". (Incidentally,
 Karl Broman has
-[a number of tutorials and guides](http://kbroman.org/pages/tutorials)
+[a number of tutorials and guides](http://kbroman.org/tutorials)
 providing accurate and concise tours of many of the tools and topics
 described here, including
 [getting started with reproducible research](http://kbroman.org/steps2rr),
