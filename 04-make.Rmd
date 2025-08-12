@@ -36,7 +36,7 @@ along with R, knitr, pandoc, and a
 [TeX distribution](https://tug.org/mactex/). Note that the default
 set-ups for `knitr` and `pandoc`---the two key pieces of the
 process---will do most of what we want with no further tweaking. What
-I will you here are just the relevant options to use and switches to
+I will show you here are just the relevant options to use and switches to
 set for these tools, together with some templates and document samples
 showing how nice-looking output can be produced in practice.
 
