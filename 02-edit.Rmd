@@ -184,7 +184,7 @@ from plain text documents.[^4]
 
 [^3]: For further argument about the advantages of text-editors over
     word processors see Allin Cottrell's polemic, "[Word Processors:
-    Stupid and Inefficient](http://www.ecn.wfu.edu/~cottrell/wp.html)".
+    Stupid and Inefficient](https://web.archive.org/web/20191118051359/http://ricardo.ecn.wfu.edu/~cottrell/wp.html)".
 
 
 [^4]: The actual business of *giving* talks based on your work is beyond
